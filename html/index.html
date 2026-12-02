@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameArena</title>
+  <link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+  <script src="../js/main.js" defer></script>
+  
+</head>
+<body>
+  <nav class="nav">
+    <a href="#home" class="logo">🎮 GameArena</a>
+    <ul id="links">
+      <li><a href="#home">Home</a></li><li><a href="#games">OUR GAMES</a></li>
+      <li><a href="#what">What We Do</a></li><li><a href="#team">Our Team</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+    <div class="nav-r"><span>🔔</span><span>💬</span><button class="btn sm">Sign In</button></div>
+  </nav>
+
+  <header id="home" class="hero">
+    <p class="eyebrow">NEXT-GEN GAMING STUDIO</p>
+    <h1>Play. Compete. <span>Win.</span></h1>
+    <p class="sub">The ultimate destination for competitive gaming, esports tournaments, and gaming community.</p>
+    <div class="hero-btns"><a href="#games" class="btn">Explore Games</a><a href="#contact" class="btn outline">Join Us</a></div>
+  </header>
+
+  <section id="games" class="sec">
+    <p class="eyebrow">OUR GAMES</p><h2>Featured Titles</h2>
+    <div class="games" id="games-grid"></div>
+  </section>
+
+  <section id="what" class="sec">
+    <p class="eyebrow">WHAT WE DO</p>
+    <h2>More Than Just Games<br>We Build <span>Interactive</span> Journeys</h2>
+    <div class="services" id="services"></div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track" id="row1"></div><div class="track rev" id="row2"></div></div>
+
+  <section id="team" class="sec">
+    <p class="eyebrow">OUR TEAM</p><h2>Our Best Team Members</h2>
+    <p class="sub">Meet the professional gamers and experts behind our success</p>
+    <div class="team" id="team-grid"></div>
+  </section>
+
+  <section id="contact" class="sec contact">
+    <p class="eyebrow">CONTACT US</p><h2>Get In Touch</h2>
+    <p class="sub">Have questions or need support? We're here to help!</p>
+    <div class="c-grid">
+      <div class="c-left">
+        <div class="info"><i>📍</i><div><h3>Our Location</h3><p>123 Gaming Street, Esports City, EC 12345</p></div></div>
+        <div class="info"><i>📞</i><div><h3>Phone Number</h3><p>+1 (555) 123-4567</p></div></div>
+        <div class="info"><i>✉</i><div><h3>Email Address</h3><p>contact@gamearena.com</p></div></div>
+        <div class="join"><h3>Join Our Community</h3><p>Connect with us on social media for the latest updates</p>
+          <div class="soc"><span>D</span><span>X</span><span>◎</span><span>▶</span></div></div>
+      </div>
+      <form id="form" class="form" novalidate>
+        <h3>Send us a Message</h3>
+        <div class="two"><label>First Name<input id="fn" placeholder="Your first name"></label><label>Last Name<input id="ln" placeholder="Your last name"></label></div>
+        <label>Email Address<input id="em" type="email" placeholder="your.email@example.com"></label>
+        <label>Subject<select id="sb"><option>General Inquiry</option><option>Tournament Support</option><option>Bug Report</option><option>Partnership</option></select></label>
+        <label>Message<textarea id="ms" rows="4" placeholder="Tell us how we can help you..."></textarea></label>
+        <label class="chk"><input type="checkbox" id="nl"> Subscribe to our newsletter for gaming updates</label>
+        <p id="msg" class="note"></p>
+        <button class="btn block">Send Message ➤</button>
+        <div class="stats"><div><b>24/7</b><span>Support Available</span></div><div><b>&lt;1hr</b><span>Average Response</span></div></div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="f-" id="f-grid"></div>
+    <div class="f-bot"><span>© 2025 GameArena. All rights reserved.</span><span>Privacy Policy &nbsp; Terms of Service &nbsp; Cookie Policy</span></div>
+  </footer>
+</body>
+</html>
